@@ -1,4 +1,4 @@
-function calcularRankeadas(vitorias, derrotas) {
+function calculadoraRankeadas(vitorias, derrotas) {
     let saldoVitorias = vitorias - derrotas;
     let nivel = "";
 
@@ -27,7 +27,7 @@ while (continuar) {
     let vitorias = Number(prompt("Digite a quantidade de vitórias:"));
     let derrotas = Number(prompt("Digite a quantidade de derrotas:"));
 
-    let resultado = calcularRankeadas(vitorias, derrotas);
+    let resultado = calculadoraRankeadas(vitorias, derrotas);
 
     alert(`O Herói tem de saldo de ${resultado.saldoVitorias} e está no nível de ${resultado.nivel}`);
 
